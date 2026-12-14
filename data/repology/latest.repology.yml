@@ -1,3 +1,84 @@
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: unarchiver
+  binname: unarchiver
+  visiblename: unarchiver
+  version: 1.10.8
+  origversion: 1.10.8-6
+  status: newest
+  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
+  licenses:
+    - LGPL-2.1-only
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: unarchiver
+  binname: unarchiver
+  visiblename: unarchiver
+  version: 1.10.8
+  origversion: 1.10.8-7
+  status: newest
+  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
+  licenses:
+    - LGPL-2.1-only
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.8.1
+  origversion: 1.8.1-2
+  status: outdated
+  maintainers:
+    - kraai@debian.org
+    - asias.hejun@gmail.com
+    - julian@debian.org
+  categories:
+    - universe/utils
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: unarchiver
+  binname: unarchiver
+  visiblename: unarchiver
+  version: 1.10.8
+  origversion: 1.10.8-7
+  status: newest
+  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
+  licenses:
+    - LGPL-2.1-only
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: unar
+  visiblename: unar
+  version: 1.10.7
+  origversion: 1.10.7-150200.3.3.2
+  status: outdated
+  summary: Multi-format unarchiver
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+- repo: salix_14_2
+  srcname: unar
+  visiblename: unar
+  version: 1.9.1
+  origversion: null
+  status: outdated
+  summary: unar (application for uncompressing archive files)
+- repo: mageia_cauldron
+  subrepo: core/release
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8-6.mga11
+  status: newest
+  summary: Multi format application for uncompressing archive files
+  licenses:
+    - LGPLv2+
+  categories:
+    - Archiving/Compression
 - repo: alt_p11
   srcname: unar
   binnames:
@@ -115,6 +196,15 @@
     - yavor@gnu.org
   categories:
     - utils
+- repo: scoop
+  subrepo: main
+  binname: unar
+  visiblename: unar
+  version: 1.8.1
+  origversion: null
+  status: outdated
+  licenses:
+    - LGPL-2.1-or-later
 - repo: debian_14
   subrepo: forky/main
   srcname: unar
@@ -365,21 +455,13 @@
     - LGPL-2.1
   categories:
     - app-arch
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: homebrew
   srcname: unar
-  binnames:
-    - unar
   visiblename: unar
   version: 1.10.8
-  origversion: 1.10.8+ds1-9
+  origversion: null
   status: newest
-  maintainers:
-    - pkg-gnustep-maintainers@lists.alioth.debian.org
-    - tar@debian.org
-    - yavor@gnu.org
-  categories:
-    - utils
+  summary: Command-line unarchiving tools supporting multiple formats
 - repo: homebrew
   srcname: unar
   visiblename: unar
@@ -457,53 +539,6 @@
     - LGPLv2+
   categories:
     - Archiving/Compression
-- repo: mageia_cauldron
-  subrepo: core/release
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8-6.mga11
-  status: newest
-  summary: Multi format application for uncompressing archive files
-  licenses:
-    - LGPLv2+
-  categories:
-    - Archiving/Compression
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: unarchiver
-  binname: unarchiver
-  visiblename: unarchiver
-  version: 1.10.8
-  origversion: 1.10.8-6
-  status: newest
-  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
-  licenses:
-    - LGPL-2.1-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: unarchiver
-  binname: unarchiver
-  visiblename: unarchiver
-  version: 1.10.8
-  origversion: 1.10.8-7
-  status: newest
-  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
-  licenses:
-    - LGPL-2.1-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: unarchiver
-  binname: unarchiver
-  visiblename: unarchiver
-  version: 1.10.8
-  origversion: 1.10.8-7
-  status: newest
-  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
-  licenses:
-    - LGPL-2.1-only
 - repo: nix_stable_24_05
   srcname: unar
   visiblename: unar
@@ -559,20 +594,6 @@
     - peter@hoeg.com
   licenses:
     - LGPL-2.1-or-later
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.7+really1.10.1
-  origversion: 1.10.7+ds1+really1.10.1-2
-  status: outdated
-  maintainers:
-    - pkg-a11y-devel@alioth-lists.debian.net
-    - byang@debian.org
-  categories:
-    - utils
 - repo: nix_stable_26_11
   srcname: unar
   visiblename: unar
@@ -671,12 +692,12 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
-- repo: opensuse_leap_15_5
+- repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: unar
   visiblename: unar
   version: 1.10.7
-  origversion: 1.10.7-150200.3.3.2
+  origversion: 1.10.7-150200.3.6.1
   status: outdated
   summary: Multi-format unarchiver
   licenses:
@@ -689,18 +710,6 @@
   visiblename: unar
   version: 1.10.7
   origversion: 1.10.7-150200.3.3.2
-  status: outdated
-  summary: Multi-format unarchiver
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: unar
-  visiblename: unar
-  version: 1.10.7
-  origversion: 1.10.7-150200.3.6.1
   status: outdated
   summary: Multi-format unarchiver
   licenses:
@@ -739,7 +748,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: unar
   binnames:
     - unar
@@ -754,7 +763,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: unar
   binnames:
     - unar
@@ -792,6 +801,35 @@
     - julian@debian.org
   categories:
     - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8+ds1-9
+  status: newest
+  maintainers:
+    - pkg-gnustep-maintainers@lists.alioth.debian.org
+    - tar@debian.org
+    - yavor@gnu.org
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.7+really1.10.1
+  origversion: 1.10.7+ds1+really1.10.1-2
+  status: outdated
+  maintainers:
+    - pkg-a11y-devel@alioth-lists.debian.net
+    - byang@debian.org
+  categories:
+    - utils
 - repo: raspbian_stable
   subrepo: main
   srcname: unar
@@ -800,6 +838,21 @@
   visiblename: unar
   version: 1.10.8
   origversion: 1.10.8+ds1-9
+  status: newest
+  maintainers:
+    - pkg-gnustep-maintainers@lists.alioth.debian.org
+    - tar@debian.org
+    - yavor@gnu.org
+  categories:
+    - utils
+- repo: raspbian_testing
+  subrepo: main
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8+ds1-10
   status: newest
   maintainers:
     - pkg-gnustep-maintainers@lists.alioth.debian.org
@@ -843,22 +896,6 @@
     - LGPLv2+
   categories:
     - Archiving/Compression
-- repo: salix_14_2
-  srcname: unar
-  visiblename: unar
-  version: 1.9.1
-  origversion: null
-  status: outdated
-  summary: unar (application for uncompressing archive files)
-- repo: scoop
-  subrepo: main
-  binname: unar
-  visiblename: unar
-  version: 1.8.1
-  origversion: null
-  status: outdated
-  licenses:
-    - LGPL-2.1-or-later
 - repo: slackbuilds
   srcname: system/unar
   visiblename: system/unar
@@ -879,21 +916,6 @@
   summary: Command line tools for archive and file unarchiving and extraction
   maintainers:
     - termux@github
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.8.1
-  origversion: 1.8.1-2
-  status: outdated
-  maintainers:
-    - kraai@debian.org
-    - asias.hejun@gmail.com
-    - julian@debian.org
-  categories:
-    - universe/utils
 - repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: unar
@@ -1055,25 +1077,3 @@
     - orphan@voidlinux.org
   licenses:
     - LGPL-2.1-or-later
-- repo: raspbian_testing
-  subrepo: main
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8+ds1-10
-  status: newest
-  maintainers:
-    - pkg-gnustep-maintainers@lists.alioth.debian.org
-    - tar@debian.org
-    - yavor@gnu.org
-  categories:
-    - utils
-- repo: homebrew
-  srcname: unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: null
-  status: newest
-  summary: Command-line unarchiving tools supporting multiple formats
