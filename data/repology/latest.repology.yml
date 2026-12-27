@@ -1,56 +1,82 @@
-- repo: scoop
-  subrepo: main
-  binname: unar
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: unarchiver
+  binname: unarchiver
+  visiblename: unarchiver
+  version: 1.10.8
+  origversion: 1.10.8-7
+  status: newest
+  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
+  licenses:
+    - LGPL-2.1-only
+- repo: nix_stable_24_05
+  srcname: unar
   visiblename: unar
+  version: 1.10.7
+  origversion: null
+  status: outdated
+  summary: An archive unpacker program
+  maintainers:
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8+ds1-9
+  status: newest
+  maintainers:
+    - pkg-gnustep-maintainers@lists.alioth.debian.org
+    - tar@debian.org
+    - yavor@gnu.org
+  categories:
+    - utils
+- repo: parrot
+  subrepo: parrot/main
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8+ds1-9
+  status: newest
+  maintainers:
+    - pkg-gnustep-maintainers@lists.alioth.debian.org
+    - tar@debian.org
+    - yavor@gnu.org
+  categories:
+    - utils
+- repo: pclinuxos
+  srcname: unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8-1pclos2024
+  status: newest
+  summary: Multi format application for uncompressing archive files
+  categories:
+    - Archiving/Compression
+- repo: nix_stable_24_11
+  srcname: unar
+  visiblename: unar
+  version: 1.10.7
+  origversion: null
+  status: outdated
+  summary: Archive unpacker program
+  maintainers:
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: chocolatey
+  binname: unar
+  visiblename: The Unarchiver (command-line)
   version: 1.8.1
   origversion: null
   status: outdated
-  licenses:
-    - LGPL-2.1-or-later
-- repo: fedora_42
-  subrepo: release
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8-10.fc42
-  status: newest
-  summary: Multi-format extractor
-  licenses:
-    - LicenseRef-Callaway-LGPLv2+
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: unar
-  binnames:
-    - unar
-    - unar-debuginfo
-    - unar-debugsource
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8-5.fc40
-  status: newest
-  summary: Multi-format extractor
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8-7.fc41
-  status: newest
-  summary: Multi-format extractor
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
+  summary: Extract files from various archive formats.
 - repo: alt_p11
   srcname: unar
   binnames:
@@ -95,24 +121,6 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
-- repo: rosa_13
-  subrepo: contrib/release
-  srcname: unar
-  binnames:
-    - unar
-    - unar-debuginfo
-    - unar-debugsource
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8-3
-  status: newest
-  summary: Multi-format extractor
-  maintainers:
-    - a.proklov@rosa.ru
-  licenses:
-    - LGPLv2+
-  categories:
-    - Archiving/Compression
 - repo: arch
   subrepo: extra
   srcname: unarchiver
@@ -135,13 +143,6 @@
   summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
   licenses:
     - LGPL-2.1-only
-- repo: chocolatey
-  binname: unar
-  visiblename: The Unarchiver (command-line)
-  version: 1.8.1
-  origversion: null
-  status: outdated
-  summary: Extract files from various archive formats.
 - repo: debian_11
   subrepo: bullseye/main
   srcname: unar
@@ -311,13 +312,50 @@
     - LGPLv2+
   categories:
     - Unspecified
-- repo: salix_14_2
+- repo: fedora_40
+  subrepo: release
   srcname: unar
+  binnames:
+    - unar
+    - unar-debuginfo
+    - unar-debugsource
   visiblename: unar
-  version: 1.9.1
-  origversion: null
-  status: outdated
-  summary: unar (application for uncompressing archive files)
+  version: 1.10.8
+  origversion: 1.10.8-5.fc40
+  status: newest
+  summary: Multi-format extractor
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8-7.fc41
+  status: newest
+  summary: Multi-format extractor
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8-10.fc42
+  status: newest
+  summary: Multi-format extractor
+  licenses:
+    - LicenseRef-Callaway-LGPLv2+
+  categories:
+    - Unspecified
 - repo: fedora_43
   subrepo: release
   srcname: unar
@@ -519,39 +557,6 @@
   summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
   licenses:
     - LGPL-2.1-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: unarchiver
-  binname: unarchiver
-  visiblename: unarchiver
-  version: 1.10.8
-  origversion: 1.10.8-7
-  status: newest
-  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
-  licenses:
-    - LGPL-2.1-only
-- repo: nix_stable_24_05
-  srcname: unar
-  visiblename: unar
-  version: 1.10.7
-  origversion: null
-  status: outdated
-  summary: An archive unpacker program
-  maintainers:
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: nix_stable_24_11
-  srcname: unar
-  visiblename: unar
-  version: 1.10.7
-  origversion: null
-  status: outdated
-  summary: Archive unpacker program
-  maintainers:
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.1-or-later
 - repo: nix_stable_25_05
   srcname: unar
   visiblename: unar
@@ -614,7 +619,7 @@
     - unar
   visiblename: unar
   version: 1.10.8
-  origversion: 1.10.8-4mamba
+  origversion: 1.10.8-5mamba
   status: newest
   summary: Multi-format extractor
   maintainers:
@@ -750,45 +755,6 @@
     - julian@debian.org
   categories:
     - utils
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8+ds1-9
-  status: newest
-  maintainers:
-    - pkg-gnustep-maintainers@lists.alioth.debian.org
-    - tar@debian.org
-    - yavor@gnu.org
-  categories:
-    - utils
-- repo: parrot
-  subrepo: parrot/main
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8+ds1-9
-  status: newest
-  maintainers:
-    - pkg-gnustep-maintainers@lists.alioth.debian.org
-    - tar@debian.org
-    - yavor@gnu.org
-  categories:
-    - utils
-- repo: pclinuxos
-  srcname: unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8-1pclos2024
-  status: newest
-  summary: Multi format application for uncompressing archive files
-  categories:
-    - Archiving/Compression
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: unar
@@ -881,6 +847,40 @@
     - LGPLv2+
   categories:
     - Archiving/Compression
+- repo: rosa_13
+  subrepo: contrib/release
+  srcname: unar
+  binnames:
+    - unar
+    - unar-debuginfo
+    - unar-debugsource
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8-3
+  status: newest
+  summary: Multi-format extractor
+  maintainers:
+    - a.proklov@rosa.ru
+  licenses:
+    - LGPLv2+
+  categories:
+    - Archiving/Compression
+- repo: salix_14_2
+  srcname: unar
+  visiblename: unar
+  version: 1.9.1
+  origversion: null
+  status: outdated
+  summary: unar (application for uncompressing archive files)
+- repo: scoop
+  subrepo: main
+  binname: unar
+  visiblename: unar
+  version: 1.8.1
+  origversion: null
+  status: outdated
+  licenses:
+    - LGPL-2.1-or-later
 - repo: slackbuilds
   srcname: system/unar
   visiblename: system/unar
@@ -1057,6 +1057,21 @@
   visiblename: unar
   version: 1.10.8
   origversion: 1.10.8+ds1-10
+  status: newest
+  maintainers:
+    - pkg-gnustep-maintainers@lists.alioth.debian.org
+    - tar@debian.org
+    - yavor@gnu.org
+  categories:
+    - universe/utils
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8+ds1-10build1
   status: newest
   maintainers:
     - pkg-gnustep-maintainers@lists.alioth.debian.org
