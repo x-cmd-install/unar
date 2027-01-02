@@ -1,64 +1,10 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: unarchiver
-  binname: unarchiver
-  visiblename: unarchiver
-  version: 1.10.8
-  origversion: 1.10.8-7
-  status: newest
-  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
-  licenses:
-    - LGPL-2.1-only
-- repo: nix_stable_24_05
+- repo: homebrew
   srcname: unar
   visiblename: unar
-  version: 1.10.7
+  version: HEAD
   origversion: null
-  status: outdated
-  summary: An archive unpacker program
-  maintainers:
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.1-or-later
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8+ds1-9
-  status: newest
-  maintainers:
-    - pkg-gnustep-maintainers@lists.alioth.debian.org
-    - tar@debian.org
-    - yavor@gnu.org
-  categories:
-    - utils
-- repo: parrot
-  subrepo: parrot/main
-  srcname: unar
-  binnames:
-    - unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8+ds1-9
-  status: newest
-  maintainers:
-    - pkg-gnustep-maintainers@lists.alioth.debian.org
-    - tar@debian.org
-    - yavor@gnu.org
-  categories:
-    - utils
-- repo: pclinuxos
-  srcname: unar
-  visiblename: unar
-  version: 1.10.8
-  origversion: 1.10.8-1pclos2024
-  status: newest
-  summary: Multi format application for uncompressing archive files
-  categories:
-    - Archiving/Compression
+  status: rolling
+  summary: Command-line unarchiving tools supporting multiple formats
 - repo: nix_stable_24_11
   srcname: unar
   visiblename: unar
@@ -70,13 +16,37 @@
     - peter@hoeg.com
   licenses:
     - LGPL-2.1-or-later
-- repo: chocolatey
-  binname: unar
-  visiblename: The Unarchiver (command-line)
-  version: 1.8.1
+- repo: nix_stable_25_05
+  srcname: unar
+  visiblename: unar
+  version: 1.10.8
   origversion: null
-  status: outdated
-  summary: Extract files from various archive formats.
+  status: newest
+  summary: Archive unpacker program
+  maintainers:
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: nix_stable_25_11
+  srcname: unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: null
+  status: newest
+  summary: Archive unpacker program
+  maintainers:
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.1-or-later
+- repo: pclinuxos
+  srcname: unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8-1pclos2024
+  status: newest
+  summary: Multi format application for uncompressing archive files
+  categories:
+    - Archiving/Compression
 - repo: alt_p11
   srcname: unar
   binnames:
@@ -143,6 +113,13 @@
   summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
   licenses:
     - LGPL-2.1-only
+- repo: chocolatey
+  binname: unar
+  visiblename: The Unarchiver (command-line)
+  version: 1.8.1
+  origversion: null
+  status: outdated
+  summary: Extract files from various archive formats.
 - repo: debian_11
   subrepo: bullseye/main
   srcname: unar
@@ -444,13 +421,6 @@
   origversion: null
   status: newest
   summary: Command-line unarchiving tools supporting multiple formats
-- repo: homebrew
-  srcname: unar
-  visiblename: unar
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line unarchiving tools supporting multiple formats
 - repo: kali_rolling
   subrepo: main
   srcname: unar
@@ -557,24 +527,24 @@
   summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
   licenses:
     - LGPL-2.1-only
-- repo: nix_stable_25_05
-  srcname: unar
-  visiblename: unar
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: unarchiver
+  binname: unarchiver
+  visiblename: unarchiver
   version: 1.10.8
-  origversion: null
+  origversion: 1.10.8-7
   status: newest
-  summary: Archive unpacker program
-  maintainers:
-    - peter@hoeg.com
+  summary: 'unar and lsar: Objective-C tools for uncompressing archive files'
   licenses:
-    - LGPL-2.1-or-later
-- repo: nix_stable_25_11
+    - LGPL-2.1-only
+- repo: nix_stable_24_05
   srcname: unar
   visiblename: unar
-  version: 1.10.8
+  version: 1.10.7
   origversion: null
-  status: newest
-  summary: Archive unpacker program
+  status: outdated
+  summary: An archive unpacker program
   maintainers:
     - peter@hoeg.com
   licenses:
@@ -604,9 +574,9 @@
 - repo: nix_unstable
   srcname: unar
   visiblename: unar
-  version: 1.10.8
+  version: 1.10.8-unstable-2026-12-15
   origversion: null
-  status: newest
+  status: ignored
   summary: Archive unpacker program
   maintainers:
     - peter@hoeg.com
@@ -701,11 +671,11 @@
   categories:
     - Unspecified
 - repo: opensuse_leap_15_6
-  subrepo: updates/sle
+  subrepo: main/oss
   srcname: unar
   visiblename: unar
   version: 1.10.7
-  origversion: 1.10.7-150200.3.6.1
+  origversion: 1.10.7-150200.3.3.2
   status: outdated
   summary: Multi-format unarchiver
   licenses:
@@ -713,11 +683,11 @@
   categories:
     - Unspecified
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
+  subrepo: updates/sle
   srcname: unar
   visiblename: unar
   version: 1.10.7
-  origversion: 1.10.7-150200.3.3.2
+  origversion: 1.10.7-150200.3.6.1
   status: outdated
   summary: Multi-format unarchiver
   licenses:
@@ -753,6 +723,36 @@
     - kraai@debian.org
     - asias.hejun@gmail.com
     - julian@debian.org
+  categories:
+    - utils
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8+ds1-9
+  status: newest
+  maintainers:
+    - pkg-gnustep-maintainers@lists.alioth.debian.org
+    - tar@debian.org
+    - yavor@gnu.org
+  categories:
+    - utils
+- repo: parrot
+  subrepo: parrot/main
+  srcname: unar
+  binnames:
+    - unar
+  visiblename: unar
+  version: 1.10.8
+  origversion: 1.10.8+ds1-9
+  status: newest
+  maintainers:
+    - pkg-gnustep-maintainers@lists.alioth.debian.org
+    - tar@debian.org
+    - yavor@gnu.org
   categories:
     - utils
 - repo: pureos_byzantium
